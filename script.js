@@ -2,7 +2,7 @@ let startEl=document.getElementById("start")
 let stopEl=document.getElementById("stop")
 let resetEl=document.getElementById("reset")
 let displayEl=document.getElementById("display")
-let seconds= 60
+let seconds= 10
 let intervalId
 
 
@@ -11,9 +11,13 @@ stopEl.addEventListener("click", stop)
 resetEl.addEventListener("click", reset)
 
 function timer(){
-    seconds = seconds - 1
-    displayEl.textContent = seconds
+    if (seconds>=0){
+        displayEl.textContent = seconds
+        seconds = seconds - 1
+    }
+    
 }
+
 
 function start(){
    intervalId= setInterval(timer, 1000)
@@ -24,6 +28,6 @@ function stop(){
 }
 
 function reset(){
-    seconds= 60
+    seconds= 10
     displayEl.textContent = seconds
 }
