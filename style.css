@@ -1,0 +1,13 @@
+body{
+    color: black;
+}
+.first-row{
+    display: flex;
+    gap:15px;
+    margin-bottom: 10px;
+}
+.second-row{
+    display: flex;
+    gap:15px;
+    margin-bottom: 10px;
+}
